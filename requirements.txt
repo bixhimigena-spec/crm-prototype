@@ -1,0 +1,24 @@
+# requirements.txt — CRM+RFM Prototype
+# Punim diplome MSh, Migena Bixhi, TBU, 2026
+#
+# Versionet janë të fiksuara për të garantuar riprodhueshmëri
+# (në përputhje me random_state=42 të K-means).
+
+# Analitika
+pandas>=2.0.0,<3.0.0
+numpy>=1.24.0,<2.0.0
+scikit-learn>=1.3.0,<2.0.0
+openpyxl>=3.1.0
+
+# API backend (shtresa e logjikës së biznesit)
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+requests>=2.31.0
+
+# Dashboard (shtresa e prezantimit)
+dash>=2.16.0
+plotly>=5.19.0
+
+# Vizualizim për figurat statike (rikrijim i 6 figurave)
+matplotlib>=3.8.0
